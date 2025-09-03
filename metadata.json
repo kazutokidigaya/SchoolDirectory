@@ -1,0 +1,5 @@
+{
+  "name": "School Directory",
+  "description": "A mini-project to manage a directory of schools. It allows users to add new school details through a form and view all schools in a visually appealing gallery format.",
+  "requestFramePermissions": []
+}
